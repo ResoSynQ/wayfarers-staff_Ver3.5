@@ -48,7 +48,7 @@
         "isStore": false,
         "isKomyaku": false,
         "link": "https://prtimes.jp/main/html/rd/p/000000188.000097141.html",
-        "image_url": "https://prcdn.freetls.fastly.net/release_image/97141/188/97141-188-bdb4de867fe5720366b4575b93103dcc-1264x843.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+        "image_url": ""
       },
       "geometry": {
         "type": "Point",
@@ -67,7 +67,7 @@
         "isStore": false,
         "isKomyaku": false,
         "link": "https://prtimes.jp/main/html/rd/p/000000231.000024682.html",
-        "image_url": "https://prcdn.freetls.fastly.net/release_image/24682/231/24682-231-0dc6eebfe424922f93cfcfb6a69691b5-1772x997.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+        "image_url": ""
       },
       "geometry": {
         "type": "Point",
@@ -86,7 +86,7 @@
         "isStore": false,
         "isKomyaku": false,
         "link": "https://prtimes.jp/main/html/rd/p/000000075.000068158.html",
-        "image_url": "https://prcdn.freetls.fastly.net/release_image/68158/75/68158-75-07b09b245f51637a106b1437bf3aeb36-3900x2925.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+        "image_url": ""
       },
       "geometry": {
         "type": "Point",
@@ -105,7 +105,7 @@
         "isStore": false,
         "isKomyaku": false,
         "link": "https://prtimes.jp/main/html/rd/p/000002203.000016751.html",
-        "image_url": "https://prcdn.freetls.fastly.net/release_image/16751/2203/16751-2203-c043f3efb5d75db9b6e4569bd8a78349-3840x1920.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+        "image_url": ""
       },
       "geometry": {
         "type": "Point",
@@ -2138,7 +2138,7 @@
         "isStore": false,
         "isKomyaku": false,
         "link": "https://www.kobelco.co.jp/notices/2025/1218600_18560.html",
-        "image_url": ""
+        "image_url": "https://www.kobelco.co.jp/app-files/img/symbol/ogp.webp"
       },
       "geometry": {
         "type": "Point",
@@ -2347,7 +2347,7 @@
         "isStore": true,
         "isKomyaku": false,
         "link": "https://www.instagram.com/p/DalfgwECeqF/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==",
-        "image_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/741671055_18599635276031936_3389225437979274047_n.jpg?stp=c460.0.1383.1382a_dst-jpg_e35_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=QMyx-zklgy0Q7kNvwGJJQPg&_nc_oc=AdqQmd900Uombkx0tG6vQg4wo7GTQUHiv3FTCYw9W2zrHL4Cg-7ptv8DfwbFxwQh0Sk&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=j6-pv2FhSPD1fQeHAs1XpA&_nc_ss=7f70f&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXl2UfjDfJpfrxSRFGBQoIeEQoqi3uRfIvk8sRFAO20XA&oe=6B12F94D"
+        "image_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/741671055_18599635276031936_3389225437979274047_n.jpg?stp=c460.0.1383.1382a_dst-jpg_e35_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=QMyx-zklgy0Q7kNvwHv_jlQ&_nc_oc=Adp14Ivqf_CNv2H8HcpNUs150KXjsN-ZgO9fp3FGo_iGGRe-Z8_THLEwpObeYe-J1Dk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=Yn99l1MUzR5ys1ms80lARQ&_nc_ss=7f70f&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWjV3fwI9Nt5xOT-LqzMmM1aJv_RkLtVWXngJXVqYAn3A&oe=6B144ACD"
       },
       "geometry": {
         "type": "Point",
@@ -2423,7 +2423,7 @@
         "isStore": true,
         "isKomyaku": false,
         "link": "https://www.instagram.com/p/DahWKivEoTO/",
-        "image_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/741068451_18336425095268595_8303109530742012563_n.jpg?stp=c595.0.1786.1786a_dst-jpg_e35_s640x640_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2CCwZ-k7xMgQ7kNvwFVrOIn&_nc_oc=AdqNdU8VV_xpeyhW348baW-oFsZbyyf9_-H00lk_6IufUXmfR9Ls_2ET_T4hFoLCp94&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=91OpYdPjCHRQQipOy5Ewzg&_nc_ss=7f70f&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVEWZfFyorjGVlWIhYUVLlbvZjDogYSCEC0yyyDizHdnw&oe=6B12FF5A"
+        "image_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/741068451_18336425095268595_8303109530742012563_n.jpg?stp=c595.0.1786.1786a_dst-jpg_e35_s640x640_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2CCwZ-k7xMgQ7kNvwGP5iJ1&_nc_oc=AdocBbOpFFCsTrrsqMN59Z73DpPWd9yQgNmRNkzI9r_eOBJVJC7OytdZRruBeRr4NPw&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=6vFIS_lSkrO_ur5JwmAf4A&_nc_ss=7f70f&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUSn9nJAJTYMZ1P4Jnt16F5FCm6iKjqevNd_glOSz-b1A&oe=6B1450DA"
       },
       "geometry": {
         "type": "Point",
@@ -3031,7 +3031,7 @@
         "isStore": false,
         "isKomyaku": false,
         "link": "https://www.instagram.com/p/DbKK7NEGE7E/?img_index=1",
-        "image_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/753225335_18022982300902789_7585897524133363841_n.jpg?stp=c604.0.1815.1814a_dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2RnwnEMeJ6IQ7kNvwGB6jln&_nc_oc=AdrL8qgjObqOLfsBeMyoDevVp39x5kvSXlYIPAVDabUTJxjJXQDfIRCjmTwRfo9Tj_k&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=eAnJU3iTLvx58nlezRp-Cg&_nc_ss=7f70f&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVBjmMO3iGmuYvMJQgA_ZANsQUKzentj9iPi-TuJpb_-A&oe=6B13011F"
+        "image_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/753225335_18022982300902789_7585897524133363841_n.jpg?stp=c604.0.1815.1814a_dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2RnwnEMeJ6IQ7kNvwHqNLXd&_nc_oc=AdpzngRMK4BRks8j8d_SPZMJ8Mc43o28ELAslJT-dnXLAo5Z2ryVvWVd32X6cM2MzqM&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=OJ3HjYoTsPBSBK1CrVOadg&_nc_ss=7f70f&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWlikrchaDz9518AUQDCcRpwWT-sjs5j6kBGKeg9dGq-g&oe=6B14529F"
       },
       "geometry": {
         "type": "Point",
@@ -3088,7 +3088,7 @@
         "isStore": false,
         "isKomyaku": false,
         "link": "https://www.instagram.com/p/DSEdd_lAVML/",
-        "image_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/597898317_17923907505186513_2290017976650464759_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Y10E4oWn9MUQ7kNvwHh2RgR&_nc_oc=AdoaP4jYPWco0TKEB83nmhfwNBTEu2BFhYSrwgCcjf_VqZIEGak5x-BwmTaVCLXmz1s&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=dpFOB7KRiu_HYcBmDyIHWA&_nc_ss=7f70f&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVpAJ4XHJC1yGkHrMO_m80AqyB-uB-tLHM538_TukJ-HA&oe=6B1313B2"
+        "image_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/597898317_17923907505186513_2290017976650464759_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=q7y4Q8eGgXQQ7kNvwG7GzPp&_nc_oc=AdqOPr3VAS3c7u1pz1xxCi2nWciYcM1K5pdeSYOZz7FBGgXlBsS_DXvCWl17h-dSngo&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=XttiM1kfe_s1bkdHkex_Yw&_nc_ss=7f70f&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUL3BYzHu_Ms4_Q2DrbJiGHKa0bNfFcfUMN7KOx3erspQ&oe=6B146532"
       },
       "geometry": {
         "type": "Point",
@@ -3253,32 +3253,13 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "ミャクミャクモニュメント「いらっしゃい」（阪神福駅前）",
-        "popupContent": "<b style='color:#2e7d32;'>【公開中】</b><br><b>【ミャクミャクモニュメント「いらっしゃい」（阪神福駅前）】</b><br>📅 期間: 2026/09/04 ～ 2026/11/30<br>📝 大阪・関西万博のレガシーを継承するミャクミャクモニュメント「いらっしゃい」が、第二期展示として阪神なんば線・福駅前に登場。2026年9月4日に除幕式を開催し、11月30日まで設置予定。モニュメントを起点に、健康・多文化・食に関連したイベントや西淀川区内の回遊・にぎわい創出をめざす。<br><br><a href='https://www.city.osaka.lg.jp/hodoshiryo/nishiyodogawa/0000685374.html' target='_blank'>🔗 詳細を開く</a>",
-        "category": "legacy",
-        "isStore": false,
-        "isKomyaku": false,
-        "link": "https://www.city.osaka.lg.jp/hodoshiryo/nishiyodogawa/0000685374.html",
-        "image_url": "https://www.city.osaka.lg.jp/main/css/img/ogp_image.png"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          135.4436735,
-          34.69933054
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "name": "People 14.（用賀駅前／GMOインターネットTOWER）",
         "popupContent": "<b style='color:#2e7d32;'>【公開中】</b><br><b>【People 14.（用賀駅前／GMOインターネットTOWER）】</b><br>📅 期間: 常設 / 時期----<br>📝 大阪・関西万博でオーストリアパビリオン隣に展示されていた、ジュリアン・オピー作「People 14.」が東京・用賀駅前のGMOインターネットTOWER付近へ移設。行き交う人々をミニマルな表現で描く両面LED作品で、都市の風景と通行人を作品の一部のように映し出す。<br><br><a href='https://at-art.jp/japan/tokyo/setagaya-tokyo/julianopie-people14/' target='_blank'>🔗 詳細を開く</a>",
         "category": "legacy",
         "isStore": false,
         "isKomyaku": false,
         "link": "https://at-art.jp/japan/tokyo/setagaya-tokyo/julianopie-people14/",
-        "image_url": ""
+        "image_url": "https://at-art.jp/wp-content/uploads/2026/08/People14_1-e1786888516168.jpg"
       },
       "geometry": {
         "type": "Point",
@@ -3443,25 +3424,6 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "ミャクミャク公式ライセンス商品POP-UP（WAY書店 パビリオンシティ田辺店）",
-        "popupContent": "<b style='color:#2e7d32;'>【公開中】</b><br><b>【ミャクミャク公式ライセンス商品POP-UP（WAY書店 パビリオンシティ田辺店）】</b><br>📅 期間: 2026/10/02 ～ 2026/11/30<br>📝 フェリシモが企画・生産したEXPO2025公式ライセンス商品24種類を販売する期間限定ショップ。絵本『ミャクミャクと… ミャクミャク誕生ものがたり』由来のアイテム、ミャクミャク1st写真集『I myaku you.』、「ふんばるず」などを展開する。<br><br><a href='https://prtimes.jp/main/html/rd/p/000004372.000012759.html' target='_blank'>🔗 詳細を開く</a>",
-        "category": "legacy",
-        "isStore": true,
-        "isKomyaku": false,
-        "link": "https://prtimes.jp/main/html/rd/p/000004372.000012759.html",
-        "image_url": "https://prcdn.freetls.fastly.net/release_image/12759/4372/12759-4372-439dc36a88f9f0b6583924300ae5c1bc-1290x480.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          135.3768495,
-          33.74381839
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "name": "ミャクミャク公式ライセンス商品POP-UP（水嶋書房 ららぽーと堺店）",
         "popupContent": "<b style='color:#2e7d32;'>【公開中】</b><br><b>【ミャクミャク公式ライセンス商品POP-UP（水嶋書房 ららぽーと堺店）】</b><br>📅 期間: 2026/10/03 ～ 2027/01/17<br>📝 フェリシモが企画・生産したEXPO2025公式ライセンス商品24種類を販売する期間限定ショップ。絵本『ミャクミャクと… ミャクミャク誕生ものがたり』由来のアイテム、ミャクミャク1st写真集『I myaku you.』、「ふんばるず」などを展開する。<br><br><a href='https://prtimes.jp/main/html/rd/p/000004372.000012759.html' target='_blank'>🔗 詳細を開く</a>",
         "category": "legacy",
@@ -3532,25 +3494,6 @@
         "coordinates": [
           135.5020918,
           34.69387333
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "EXPO2025公式ストア堂島アバンザ店 ミャクミャク撮影会参加チケット付き商品販売",
-        "popupContent": "<b style='color:#2e7d32;'>【公開中】</b><br><b>【EXPO2025公式ストア堂島アバンザ店 ミャクミャク撮影会参加チケット付き商品販売】</b><br>📅 期間: 2026/11/03 ～ 2026/11/30<br>📝 ジュンク堂書店堂島アバンザ店（大阪市北区堂島1-6-20・3階）でミャクミャク撮影会参加チケット付き商品の企画が告知されている。チケットぴあ掲載公演期間11/3〜11/30、抽選プレリザーブ申込期限10/21 23:59。11/3,4,13,18,19,23,28,29,30の開催日はユーザー提供のため個別回・対象商品の条件を公式販売ページで確認要。<br><br><a href='https://t.pia.jp/pia/event/event.do?eventBundleCd=b2670492' target='_blank'>🔗 詳細を開く</a>",
-        "category": "legacy",
-        "isStore": true,
-        "isKomyaku": false,
-        "link": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2670492",
-        "image_url": "https://image.pia.jp/images/202611/202611110084_ex.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          135.4964219,
-          34.69709224
         ]
       }
     },
@@ -3760,25 +3703,6 @@
         "coordinates": [
           135.5324761,
           34.80838525
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "日本ミャク景・巨大バナー展示（紀伊國屋書店 梅田本店）",
-        "popupContent": "<b style='color:#2e7d32;'>【公開中】</b><br><b>【日本ミャク景・巨大バナー展示（紀伊國屋書店 梅田本店）】</b><br>📅 期間: 2026/11/09 ～ 2026/11/30<br>📝 2026年11月9日、紀伊國屋書店梅田本店（阪急三番街南館1階）の1番カウンター側出入口右横に、万博公式レガシー企画「日本ミャク景」の巨大バナーが登場。2025大阪・関西万博マスターライセンスオフィスが始動した企画で、47都道府県の名所・文化・特産品とミャクミャクを組み合わせたご当地デザインを展開。店頭ではぴあ刊の関連書籍3種類も紹介・展開され、万博の記憶と地域の魅力を全国に広げる取り組み。展示終了日は未発表。<br><br><a href='https://x.com/KinoUmeda/status/2119640225270169741' target='_blank'>🔗 詳細を開く</a>",
-        "category": "legacy",
-        "isStore": false,
-        "isKomyaku": false,
-        "link": "https://x.com/KinoUmeda/status/2119640225270169741",
-        "image_url": "https://pbs.twimg.com/media/HWp5jQVbQAAVE12?format=webp&name=large"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          135.4983634,
-          34.7051931
         ]
       }
     },
