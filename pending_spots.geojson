@@ -6,6 +6,26 @@
       "type": "Feature",
       "properties": {
         "category": "local",
+        "trend_word": "中国料理店「桃源郷」、隣接ビルに移転へ　札幌パークホテル閉館後も営業継続(みんなの経済新聞ネットワーク)",
+        "name": "札幌パークホテル",
+        "address": "",
+        "reason": "老舗中華料理店の移転先が札幌パークホテル近辺であることが示唆されており、ホテル閉館後も営業を続けるため、ファンにとっては引き続き訪れる理由がある。",
+        "date": "2026-12-04",
+        "link": "https://news.yahoo.co.jp/articles/03d6475046ade862a419b1fe1910957ce0d34dbe?source=rss",
+        "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000099-minkei-000-1-view.jpg?exp=10800"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.35614169,
+          43.04750808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "local",
         "trend_word": "「KEEP OUT（立ち入り禁止）」のテープをくぐって夜の動物園へ！　暗視スコープでのぞいた動物たちの意外な姿とは？　(静岡朝日テレビ)",
         "name": "静岡市立日本平動物園",
         "address": "",
