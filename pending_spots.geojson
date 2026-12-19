@@ -6,6 +6,66 @@
       "type": "Feature",
       "properties": {
         "category": "local",
+        "trend_word": "タケノコの産地・報恩寺の竹で、住民と一緒に門松作り 中丹支援校／京都府福知山市(両丹日日新聞)",
+        "name": "報恩寺自治会事務所",
+        "address": "",
+        "reason": "地域住民と協力して門松作りを体験できる",
+        "date": "2026-12-20",
+        "link": "https://news.yahoo.co.jp/articles/7ff9936e89077c84ec0abeaaab07e2739d8df112?source=rss",
+        "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015001-rtn-000-2-view.jpg?exp=10800"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.17560235,
+          35.32876921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "local",
+        "trend_word": "南房総白浜海女まつり2027年7月17、18日に開催決定　運営ボランティアと提灯協賛募る（千葉県）(房日新聞)",
+        "name": "南房総市 白浜コミュニティセンター",
+        "address": "",
+        "reason": "伝統的な海女文化と祭りの活気を体験できる",
+        "date": "2026-12-20",
+        "link": "https://news.yahoo.co.jp/articles/fdc08cb11e6d79838fbdb765e5a51d7f936b9d91?source=rss",
+        "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00015001-bonichi-000-1-view.jpg?exp=10800"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.8959295,
+          34.90881675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "local",
+        "trend_word": "ゆず湯ぽかぽか、疲れ癒やす　12月22日の「冬至」を前に一足早く　佐賀市富士町の熊の川温泉(佐賀新聞)",
+        "name": "熊の川温泉",
+        "address": "",
+        "reason": "冬至前のゆず湯で、疲れを癒す体験ができるため。",
+        "date": "2026-12-20",
+        "link": "https://news.yahoo.co.jp/articles/7e0052d29a8a782a8f180fa47fed684926aa7a0e?source=rss",
+        "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-04854280-saga-000-1-view.jpg?exp=10800"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.2417175,
+          33.3656575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "local",
         "trend_word": "中国料理店「桃源郷」、隣接ビルに移転へ　札幌パークホテル閉館後も営業継続(みんなの経済新聞ネットワーク)",
         "name": "札幌パークホテル",
         "address": "",
