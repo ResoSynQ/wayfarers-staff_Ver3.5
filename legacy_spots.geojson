@@ -542,7 +542,7 @@
         "isStore": false,
         "isKomyaku": false,
         "link": "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000666107.html",
-        "image_url": "https://www.city.osaka.lg.jp/main/css/img/ogp_image.png"
+        "image_url": ""
       },
       "geometry": {
         "type": "Point",
@@ -2347,7 +2347,7 @@
         "isStore": true,
         "isKomyaku": false,
         "link": "https://www.instagram.com/p/DalfgwECeqF/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==",
-        "image_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/741671055_18599635276031936_3389225437979274047_n.jpg?stp=c460.0.1383.1382a_dst-jpg_e35_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IrSW-bTH_OwQ7kNvwEoyjcj&_nc_oc=AdrIMigAVknRFhs7iTBdzeI16wVCRI0BEX-wxa5NlnxdzZHTlHJYAsOeosiAu_9tA7g&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=2mrewLPpVlpQVjYCsF61DQ&_nc_ss=7f70f&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQb76Eqc2wCH6np9437taphp65Um8ubS2cdaC8FG-fvggw&oe=6B3C100D"
+        "image_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/741671055_18599635276031936_3389225437979274047_n.jpg?stp=c460.0.1383.1382a_dst-jpg_e35_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XKHck4axuD4Q7kNvwEhMief&_nc_oc=AdptDPy2EsK5SVX6EC4QnaewHzlw9XaHmqcN5IylciTRGOIYmlkH51tLkTdeajg9vEU&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=nt_RU55XyuIlEDC3QSek9w&_nc_ss=7f70f&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZxwIsiklrEWfy1CxTKp_Uzs00MqlRk2RemCKIPgmljvw&oe=6B3CB8CD"
       },
       "geometry": {
         "type": "Point",
@@ -2423,7 +2423,7 @@
         "isStore": true,
         "isKomyaku": false,
         "link": "https://www.instagram.com/p/DahWKivEoTO/",
-        "image_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/741068451_18336425095268595_8303109530742012563_n.jpg?stp=c595.0.1786.1786a_dst-jpg_e35_s640x640_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qf7GDPBDWTMQ7kNvwFVVNuy&_nc_oc=AdohGyUmHuDLok8qg_eeiKr9cvB7EIudpswrdFNXz3JlJNi09pXTHpROMGTQLOGMljI&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=1n5tZ9KnTZWtyOgBFmrEgg&_nc_ss=7f70f&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYQ6ahccf5sa5dIMDoRNw6UJ987-w1LdYM0iup9oxjJHw&oe=6B3BDDDA"
+        "image_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/741068451_18336425095268595_8303109530742012563_n.jpg?stp=c595.0.1786.1786a_dst-jpg_e35_s640x640_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qf7GDPBDWTMQ7kNvwEgMxbE&_nc_oc=AdpvM9nFlfrxD1iOzFGR1OB4tDA-JNW-GCj9Fq_rrwE-HE1foeJsPWGMPncIE_MNEpU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=47T-cPjHQkUCugyzrQ5p-w&_nc_ss=7f70f&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZvjys2A5p23I4nRRpwxtAAX4Y6T2AJjIx-olK8WGoTUA&oe=6B3CBEDA"
       },
       "geometry": {
         "type": "Point",
@@ -2968,32 +2968,13 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "EXPO2025オフィシャルポップアップストア 淳久堂書店台湾明曜店",
-        "popupContent": "<b style='color:#2e7d32;'>【公開中】</b><br><b>【EXPO2025オフィシャルポップアップストア 淳久堂書店台湾明曜店】</b><br>📅 期間: 2026/08/01 ～ 2026/12/31<br>📝 EXPO2025オフィシャルストア初の海外店舗として台湾・台北にオープン。公式ライセンス商品を通じて大阪・関西万博とミャクミャクの魅力を台湾へ発信する。<br><br><a href='https://corp.maruzenjunkudo.co.jp/info/20260727-01/' target='_blank'>🔗 詳細を開く</a>",
-        "category": "legacy",
-        "isStore": true,
-        "isKomyaku": false,
-        "link": "https://corp.maruzenjunkudo.co.jp/info/20260727-01/",
-        "image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.5521611,
-          25.04122643
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "name": "ヤマトロイド（コクヨ THE CAMPUS）",
         "popupContent": "<b style='color:#2e7d32;'>【公開中】</b><br><b>【ヤマトロイド（コクヨ THE CAMPUS）】</b><br>📅 期間: 2026/07/28 ～ 常設<br>📝 大阪・関西万博シグネチャーパビリオン『いのちの未来』に展示された大阪大学・石黒浩教授開発のアンドロイド『ヤマトロイド』が、コクヨ品川オフィスの受付に移設され実証実験に活用されている。<br><br><a href='https://www.instagram.com/p/DbKK7NEGE7E/?img_index=1' target='_blank'>🔗 詳細を開く</a>",
         "category": "legacy",
         "isStore": false,
         "isKomyaku": false,
         "link": "https://www.instagram.com/p/DbKK7NEGE7E/?img_index=1",
-        "image_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/753225335_18022982300902789_7585897524133363841_n.jpg?stp=c604.0.1815.1814a_dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=9v1pK0vskwAQ7kNvwFVTM03&_nc_oc=Ado0bH3qfwE0lQZdl6Mff2ymdNXQQ_wAtoU4fa-rkOOKyIh6kc-d6A1w88yXhMbilf4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=7g-g7_X6xJ9vO81azIJnPw&_nc_ss=7f70f&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQbxuUpZHB_RPVd7ylpCq8TFfKGog2os84KyTHPsZ7xZEw&oe=6B3BDF9F"
+        "image_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/753225335_18022982300902789_7585897524133363841_n.jpg?stp=c604.0.1815.1814a_dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=9v1pK0vskwAQ7kNvwEH4IXt&_nc_oc=AdquLvvd0FXmDNkkBu2MKef-9vYtr_3S3vdbvH6a2dL71H8zK_y2vf2IruQg-ht_8e0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=CJH2KwKA7YsLeycMgauB5g&_nc_ss=7f70f&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQb62lge6em6VAh8v-p8Sdd96AsKiZ4hk_GxQJ3Ft7WkbQ&oe=6B3CC09F"
       },
       "geometry": {
         "type": "Point",
@@ -3050,7 +3031,7 @@
         "isStore": false,
         "isKomyaku": false,
         "link": "https://www.instagram.com/p/DSEdd_lAVML/",
-        "image_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/597898317_17923907505186513_2290017976650464759_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Sg4CZnACkOQQ7kNvwG4sW7V&_nc_oc=Adq6mwxDZgr68cwK51DtMAYZ8JFvWYuXOlWIQSz1xAqDMGMV_5CrFgaF4x30AyTpWtI&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=7sRGxASPCZr6Q-OoeLXHVg&_nc_ss=7f70f&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQadmGZ4OxoQbHfwkfJHbajulWpC5T4DFAg-YEpQlhyQ4w&oe=6B3BF232"
+        "image_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/597898317_17923907505186513_2290017976650464759_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Sg4CZnACkOQQ7kNvwFEJVNh&_nc_oc=Adp6mjKjDLnP-w71gj-TxX3SHyzDnQ3bq2XzYvGuf3YVjnaaOk8D8Zbp9BzdbFiCMxY&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=Vp5MoHaeaUzB4xizVO34cw&_nc_ss=7f70f&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQaRdlzIFWrTmCysiBmf6wmUlFJsBSCQyECru7ww3PV4ZA&oe=6B3CD332"
       },
       "geometry": {
         "type": "Point",
